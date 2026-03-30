@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Clicker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 220px;
+      background: #0d0d0f;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 16px;
+      color: #fff;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .logo-icon {
+      width: 28px;
+      height: 28px;
+      background: linear-gradient(135deg, #ff4d6d, #ff8c42);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .logo-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .logo-sub {
+      font-size: 10px;
+      color: #666;
+      font-weight: 400;
+    }
+
+    #toggleBtn {
+      width: 100%;
+      padding: 10px 14px;
+      background: linear-gradient(135deg, #ff4d6d, #ff8c42);
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: opacity 0.2s, transform 0.1s;
+      letter-spacing: 0.3px;
+    }
+
+    #toggleBtn:hover { opacity: 0.9; }
+    #toggleBtn:active { transform: scale(0.97); }
+
+    #toggleBtn.active {
+      background: #1e1e22;
+      border: 1px solid #333;
+      color: #ff4d6d;
+    }
+
+    .status {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #555;
+      text-align: center;
+    }
+
+    .status.on { color: #4dff91; }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <div class="logo-icon">🎯</div>
+    <div>
+      <div class="logo-text">Auto Clicker</div>
+      <div class="logo-sub">Multi-Point Timer</div>
+    </div>
+  </div>
+
+  <button id="toggleBtn">
+    <span id="btnIcon">◎</span>
+    <span id="btnText">Open Control Panel</span>
+  </button>
+
+  <div class="status" id="statusText">Click to start setting points</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
